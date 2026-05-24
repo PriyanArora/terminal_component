@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Darker purple — pick one</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;background:#0e0a0d;color:#e8e3df;font-family:"JetBrains Mono",ui-monospace,monospace}
+  .page{padding:32px clamp(20px,5vw,56px) 56px;max-width:1400px;margin:0 auto}
+  h1{font-size:18px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#c9c2bc;margin:0 0 6px}
+  .sub{color:#8a847f;font-size:13px;margin:0 0 28px;max-width:720px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+  .card{border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden;background:#131013}
+  .swatch{aspect-ratio:4/3;display:flex;align-items:flex-end;padding:14px 16px;position:relative;justify-content:center}
+  .mini-term{background:#0e0a0d;border:1px solid rgba(255,255,255,.06);border-radius:7px;padding:10px 12px;font-size:11px;line-height:1.5;color:#e8e3df;width:78%;max-width:280px;box-shadow:0 12px 28px rgba(0,0,0,.35)}
+  .u{color:#5fd49a}.p{color:#c79cff}.cmd{color:#61c5ff}
+  .meta{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:#0a0608;border-top:1px solid rgba(255,255,255,.06)}
+  .name{font-size:13px;font-weight:600;color:#f6efe8}
+  .hex{font-size:12px;color:#b8b0a8}
+  .badge{position:absolute;top:12px;left:14px;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.78);background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.12);padding:3px 8px;border-radius:999px;backdrop-filter:blur(6px)}
+  .note{margin-top:28px;color:#8a847f;font-size:12.5px;line-height:1.7}
+  .note b{color:#ffd25c}
+  .caret{background:#e8e3df;display:inline-block;width:7px;height:11px;vertical-align:text-bottom}
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Pick the dark purple</h1>
+  <p class="sub">Your sample was <b style="color:#c79cff">#351856</b>. Below are progressively darker versions of that same hue. Reply with a letter.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="swatch" style="background:#351856">
+        <span class="badge">P0 · your sample</span>
+        <div class="mini-term">
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="cmd">ls</span></div>
+          <div>work&nbsp;&nbsp;cv.md&nbsp;&nbsp;contact.md</div>
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="caret"></span></div>
+        </div>
+      </div>
+      <div class="meta"><span class="name">Your sample</span><span class="hex">#351856</span></div>
+    </div>
+
+    <div class="card">
+      <div class="swatch" style="background:#281240">
+        <span class="badge">A · slightly darker</span>
+        <div class="mini-term">
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="cmd">ls</span></div>
+          <div>work&nbsp;&nbsp;cv.md&nbsp;&nbsp;contact.md</div>
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="caret"></span></div>
+        </div>
+      </div>
+      <div class="meta"><span class="name">Slightly darker</span><span class="hex">#281240</span></div>
+    </div>
+
+    <div class="card">
+      <div class="swatch" style="background:#1d0d2e">
+        <span class="badge">B · noticeably darker</span>
+        <div class="mini-term">
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="cmd">ls</span></div>
+          <div>work&nbsp;&nbsp;cv.md&nbsp;&nbsp;contact.md</div>
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="caret"></span></div>
+        </div>
+      </div>
+      <div class="meta"><span class="name">Noticeably darker</span><span class="hex">#1d0d2e</span></div>
+    </div>
+
+    <div class="card">
+      <div class="swatch" style="background:#13081e">
+        <span class="badge">C · very dark</span>
+        <div class="mini-term">
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="cmd">ls</span></div>
+          <div>work&nbsp;&nbsp;cv.md&nbsp;&nbsp;contact.md</div>
+          <div><span class="u">priyan@portfolio</span>:<span class="p">~</span>$ <span class="caret"></span></div>
+        </div>
+      </div>
+      <div class="meta"><span class="name">Very dark</span><span class="hex">#13081e</span></div>
+    </div>
+  </div>
+
+  <p class="note">My pick if you want a clear "darker than the sample, still purple": <b>B · #1d0d2e</b>. Tell me a letter (P0 / A / B / C) and I'll lock it in.</p>
+</div>
+</body>
+</html>

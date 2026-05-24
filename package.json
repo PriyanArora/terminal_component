@@ -1,0 +1,23 @@
+{
+  "name": "terminal-portfolio-astro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1",
+    "syntax": "node scripts/check-jsx.mjs app.jsx terminal.jsx tweaks.jsx tweaks-panel.jsx ascii-art.js filesystem.js astro/src/components/PortfolioTerminal/PortfolioTerminal.jsx astro/src/components/PortfolioTerminal/Terminal.jsx astro/src/components/PortfolioTerminal/Tweaks.jsx astro/src/components/PortfolioTerminal/data.js astro/src/components/PortfolioTerminal/keySounds.js",
+    "typecheck": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.3.0",
+    "astro": "^5.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@babel/parser": "^7.28.5",
+    "typescript": "^5.9.2"
+  }
+}
